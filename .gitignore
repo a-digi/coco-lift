@@ -1,0 +1,28 @@
+# Environment
+.env
+
+# Possible debugs
+**/__debug*
+
+# Logs
+**/logs/*
+
+# Plans
+plan/
+
+# Upload
+**/uploads/*
+
+# Database files
+**/data/db/*
+
+# OS/Editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Dependency directories
+vendor/
+
+# Test output
+*.out
