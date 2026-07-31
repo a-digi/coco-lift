@@ -153,9 +153,11 @@ func (s *ScopeSecurityLayer) Authorize(w http.ResponseWriter, r *http.Request, c
 		return nil
 	}
 
-	for _, reqScope := range requiredScopes {
-		if reqScope == string(ScopeAdminMe) {
-			return nil
+	if !isSentinelOnly(scopes) {
+		for _, reqScope := range requiredScopes {
+			if reqScope == string(ScopeAdminMe) {
+				return nil
+			}
 		}
 	}
 
